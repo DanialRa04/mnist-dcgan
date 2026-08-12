@@ -41,7 +41,3 @@ pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
 ```
 
 Run the cells from top to bottom. The notebook intentionally stops if CUDA is unavailable because its saved timing and results are GPU-specific.
-
-## Limitations
-
-The evaluator can reward classifier-friendly artifacts, so its score is a diagnostic rather than a substitute for FID or human review. Some generated digits remain rough, and the result comes from one fixed seed and one GPU. A stronger comparison would repeat training across seeds and report FID.
